@@ -3,10 +3,10 @@
   "source": "https://rwsos.rws.nl/",
   "api": "FEWS PI timeseries/grid",
   "kind": "forecast",
-  "fetchedAt": "2026-11-28T16:51:14.279Z",
-  "runAt": "2026-11-28T12:00:00Z",
-  "startTime": "2026-11-28T16:00:00Z",
-  "endTime": "2026-11-29T04:00:00Z",
+  "fetchedAt": "2026-11-28T22:46:34.277Z",
+  "runAt": "2026-11-28T18:00:00Z",
+  "startTime": "2026-11-28T22:00:00Z",
+  "endTime": "2026-11-29T10:00:00Z",
   "radiusM": 1450,
   "axesEastNorthVerified": true,
   "axisNote": "Officiële RWS-definitie: VELU oostwaarts, VELV noordwaarts.",
@@ -20,10 +20,10 @@
   "points": [
     {
       "lat": 52.7,
-      "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "lon": 5.214,
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:08.182Z",
+      "fetchedAt": "2026-11-28T22:46:27.311Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -33,10 +33,10 @@
     },
     {
       "lat": 52.7,
-      "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "lon": 5.244,
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:08.183Z",
+      "fetchedAt": "2026-11-28T22:46:27.322Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -47,9 +47,9 @@
     {
       "lat": 52.7,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:08.444Z",
+      "fetchedAt": "2026-11-28T22:46:27.614Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -60,54 +60,12 @@
     {
       "lat": 52.7,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:08.872Z",
+      "fetchedAt": "2026-11-28T22:46:28.009Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -156,64 +114,64 @@
           "vMps": 0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.7,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:08.952Z",
+      "fetchedAt": "2026-11-28T22:46:28.088Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0,
@@ -262,19 +220,61 @@
           "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.718,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.116Z",
+      "fetchedAt": "2026-11-28T22:46:28.321Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -285,9 +285,9 @@
     {
       "lat": 52.718,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.193Z",
+      "fetchedAt": "2026-11-28T22:46:28.383Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -298,9 +298,9 @@
     {
       "lat": 52.718,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.372Z",
+      "fetchedAt": "2026-11-28T22:46:28.639Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -311,54 +311,12 @@
     {
       "lat": 52.718,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.651Z",
+      "fetchedAt": "2026-11-28T22:46:28.887Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0,
@@ -389,10 +347,10 @@
         },
         {
           "time": "2026-11-29T02:00:00Z",
-          "uMps": 0,
+          "uMps": -0.1,
           "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 315
         },
         {
           "time": "2026-11-29T03:00:00Z",
@@ -403,68 +361,68 @@
         },
         {
           "time": "2026-11-29T04:00:00Z",
-          "uMps": -0.1,
+          "uMps": 0,
           "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.718,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.811Z",
+      "fetchedAt": "2026-11-28T22:46:29.132Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0,
@@ -513,19 +471,61 @@
           "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.736,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:09.900Z",
+      "fetchedAt": "2026-11-28T22:46:29.185Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -536,9 +536,9 @@
     {
       "lat": 52.736,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.062Z",
+      "fetchedAt": "2026-11-28T22:46:29.431Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -549,9 +549,9 @@
     {
       "lat": 52.736,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.137Z",
+      "fetchedAt": "2026-11-28T22:46:29.515Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -562,54 +562,12 @@
     {
       "lat": 52.736,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.487Z",
+      "fetchedAt": "2026-11-28T22:46:29.926Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -641,9 +599,9 @@
         {
           "time": "2026-11-29T02:00:00Z",
           "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         },
         {
           "time": "2026-11-29T03:00:00Z",
@@ -658,64 +616,64 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.736,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.579Z",
+      "fetchedAt": "2026-11-28T22:46:29.998Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -740,23 +698,23 @@
         {
           "time": "2026-11-29T01:00:00Z",
           "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
         },
         {
           "time": "2026-11-29T02:00:00Z",
           "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
         },
         {
           "time": "2026-11-29T03:00:00Z",
           "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
         },
         {
           "time": "2026-11-29T04:00:00Z",
@@ -764,19 +722,61 @@
           "vMps": 0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.754,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.767Z",
+      "fetchedAt": "2026-11-28T22:46:30.261Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [],
@@ -787,54 +787,12 @@
     {
       "lat": 52.754,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:10.988Z",
+      "fetchedAt": "2026-11-28T22:46:30.458Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -883,64 +841,64 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.754,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:11.195Z",
+      "fetchedAt": "2026-11-28T22:46:30.742Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.2,
-          "vMps": -0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 116.56505117707798
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.2,
-          "vMps": -0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 116.56505117707798
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.2,
@@ -989,70 +947,70 @@
           "vMps": -0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.754,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:11.360Z",
+      "fetchedAt": "2026-11-28T22:46:30.941Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
           "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.2,
-          "vMps": -0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 116.56505117707798
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         },
         {
           "time": "2026-11-28T23:00:00Z",
@@ -1095,64 +1053,64 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.754,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:11.575Z",
+      "fetchedAt": "2026-11-28T22:46:31.232Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -1198,72 +1156,72 @@
         {
           "time": "2026-11-29T04:00:00Z",
           "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
           "vMps": 0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.772,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:11.761Z",
+      "fetchedAt": "2026-11-28T22:46:31.393Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
           "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.2,
+          "uMps": 0.1,
           "vMps": 0,
-          "speedKnots": 0.38876889800000003,
+          "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
         },
         {
@@ -1307,69 +1265,69 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.772,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:11.932Z",
+      "fetchedAt": "2026-11-28T22:46:31.658Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.2,
-          "vMps": 0,
-          "speedKnots": 0.38876889800000003,
-          "toGridDeg": 90
-        },
-        {
           "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.2,
+          "uMps": 0.1,
           "vMps": 0,
-          "speedKnots": 0.38876889800000003,
+          "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
         },
         {
@@ -1413,64 +1371,64 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.772,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:12.151Z",
+      "fetchedAt": "2026-11-28T22:46:31.800Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -1519,64 +1477,64 @@
           "vMps": 0,
           "speedKnots": 0,
           "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.772,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:12.284Z",
+      "fetchedAt": "2026-11-28T22:46:32.062Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -1608,19 +1566,167 @@
         {
           "time": "2026-11-29T02:00:00Z",
           "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         },
         {
           "time": "2026-11-29T03:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T04:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
           "uMps": 0.1,
           "vMps": -0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 135
         },
         {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        }
+      ],
+      "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
+      "runAt": "2026-11-28T18:00:00Z",
+      "status": "available",
+      "reason": null
+    },
+    {
+      "lat": 52.772,
+      "lon": 5.334,
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
+      "basin": "ijsselmeer",
+      "fetchedAt": "2026-11-28T22:46:32.228Z",
+      "kind": "forecast",
+      "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
+      "events": [
+        {
+          "time": "2026-11-28T22:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-28T23:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T00:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T01:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T02:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T03:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
           "time": "2026-11-29T04:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
           "uMps": 0,
           "vMps": 0,
           "speedKnots": 0,
@@ -1628,167 +1734,19 @@
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
-      "status": "available",
-      "reason": null
-    },
-    {
-      "lat": 52.772,
-      "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
-      "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:12.518Z",
-      "kind": "forecast",
-      "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
-      "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 45
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T23:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-29T00:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-29T01:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-29T02:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-29T03:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-29T04:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        }
-      ],
-      "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.79,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:12.735Z",
+      "fetchedAt": "2026-11-28T22:46:32.514Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -1837,70 +1795,70 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.79,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:12.881Z",
+      "fetchedAt": "2026-11-28T22:46:32.665Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.2,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 333.434948822922
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.2,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 333.434948822922
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.2,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 333.434948822922
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.2,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 333.434948822922
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
-        },
-        {
           "time": "2026-11-28T22:00:00Z",
           "uMps": -0.1,
-          "vMps": 0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 315
+          "vMps": 0.2,
+          "speedKnots": 0.4346568417328411,
+          "toGridDeg": 333.434948822922
         },
         {
           "time": "2026-11-28T23:00:00Z",
@@ -1943,64 +1901,64 @@
           "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.79,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.130Z",
+      "fetchedAt": "2026-11-28T22:46:32.917Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": -0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 180
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": -0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 180
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -2010,10 +1968,10 @@
         },
         {
           "time": "2026-11-28T23:00:00Z",
-          "uMps": 0.1,
+          "uMps": 0,
           "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
         },
         {
           "time": "2026-11-29T00:00:00Z",
@@ -2024,10 +1982,10 @@
         },
         {
           "time": "2026-11-29T01:00:00Z",
-          "uMps": 0.1,
+          "uMps": 0,
           "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
         },
         {
           "time": "2026-11-29T02:00:00Z",
@@ -2049,70 +2007,70 @@
           "vMps": -0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.79,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.240Z",
+      "fetchedAt": "2026-11-28T22:46:33.075Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
+          "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
-        },
-        {
-          "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
         },
         {
           "time": "2026-11-28T23:00:00Z",
@@ -2124,9 +2082,9 @@
         {
           "time": "2026-11-29T00:00:00Z",
           "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         },
         {
           "time": "2026-11-29T01:00:00Z",
@@ -2155,70 +2113,70 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": -0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 180
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.79,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.488Z",
+      "fetchedAt": "2026-11-28T22:46:33.316Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
           "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.1,
+          "uMps": 0,
           "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "speedKnots": 0,
+          "toGridDeg": null
         },
         {
           "time": "2026-11-28T23:00:00Z",
@@ -2243,17 +2201,17 @@
         },
         {
           "time": "2026-11-29T02:00:00Z",
-          "uMps": 0.1,
-          "vMps": 0,
+          "uMps": 0,
+          "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "toGridDeg": 0
         },
         {
           "time": "2026-11-29T03:00:00Z",
           "uMps": 0.1,
-          "vMps": 0,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 90
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 45
         },
         {
           "time": "2026-11-29T04:00:00Z",
@@ -2261,64 +2219,64 @@
           "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.808,
       "lon": 5.214,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.622Z",
+      "fetchedAt": "2026-11-28T22:46:33.492Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": -0.2,
-          "vMps": 0.1,
-          "speedKnots": 0.4346568417328411,
-          "toGridDeg": 296.565051177078
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": -0.2,
@@ -2367,77 +2325,77 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 270
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.808,
       "lon": 5.244,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.825Z",
+      "fetchedAt": "2026-11-28T22:46:33.746Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
         {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
+          "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
         },
         {
-          "time": "2026-11-28T22:00:00Z",
-          "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
-        },
-        {
           "time": "2026-11-28T23:00:00Z",
           "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         },
         {
           "time": "2026-11-29T00:00:00Z",
@@ -2473,64 +2431,64 @@
           "vMps": 0,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": 0,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 90
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.808,
       "lon": 5.274,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:13.943Z",
+      "fetchedAt": "2026-11-28T22:46:33.892Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0.1,
-          "vMps": -0.1,
-          "speedKnots": 0.27490112409022127,
-          "toGridDeg": 135
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0.1,
@@ -2579,64 +2537,64 @@
           "vMps": -0.1,
           "speedKnots": 0.27490112409022127,
           "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0.1,
+          "vMps": -0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 135
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.808,
       "lon": 5.304,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:14.185Z",
+      "fetchedAt": "2026-11-28T22:46:34.146Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0,
-          "speedKnots": 0,
-          "toGridDeg": null
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0,
@@ -2685,64 +2643,64 @@
           "vMps": 0,
           "speedKnots": 0,
           "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": 0,
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     },
     {
       "lat": 52.808,
       "lon": 5.334,
-      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T12:00:00Z",
+      "layer": "-ijsselmeer_fm_harmonie--stroom--2026-11-28T18:00:00Z",
       "basin": "ijsselmeer",
-      "fetchedAt": "2026-11-28T16:51:14.279Z",
+      "fetchedAt": "2026-11-28T22:46:34.277Z",
       "kind": "forecast",
       "source": "https://rwsos.rws.nl/matroos-open/rest/fewspiservice/v1/timeseries/grid",
       "events": [
-        {
-          "time": "2026-11-28T16:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T17:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T18:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T19:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T20:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
-        {
-          "time": "2026-11-28T21:00:00Z",
-          "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
-        },
         {
           "time": "2026-11-28T22:00:00Z",
           "uMps": 0,
@@ -2753,9 +2711,9 @@
         {
           "time": "2026-11-28T23:00:00Z",
           "uMps": 0,
-          "vMps": 0.1,
-          "speedKnots": 0.19438444900000001,
-          "toGridDeg": 0
+          "vMps": 0,
+          "speedKnots": 0,
+          "toGridDeg": null
         },
         {
           "time": "2026-11-29T00:00:00Z",
@@ -2791,10 +2749,52 @@
           "vMps": 0.1,
           "speedKnots": 0.19438444900000001,
           "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T05:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 315
+        },
+        {
+          "time": "2026-11-29T06:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 315
+        },
+        {
+          "time": "2026-11-29T07:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T08:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T09:00:00Z",
+          "uMps": 0,
+          "vMps": 0.1,
+          "speedKnots": 0.19438444900000001,
+          "toGridDeg": 0
+        },
+        {
+          "time": "2026-11-29T10:00:00Z",
+          "uMps": -0.1,
+          "vMps": 0.1,
+          "speedKnots": 0.27490112409022127,
+          "toGridDeg": 315
         }
       ],
       "coordinateNote": "Point coordinates are request coordinates; FEWS header lat/lon is reference location, not sampled cell.",
-      "runAt": "2026-11-28T12:00:00Z",
+      "runAt": "2026-11-28T18:00:00Z",
       "status": "available",
       "reason": null
     }
